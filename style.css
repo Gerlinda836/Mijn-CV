@@ -1,0 +1,90 @@
+Algemene pagina achtergrond */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: lightgray;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Header */
+header {
+    background-color: darkblue;
+    color: white;
+    width: 80%;
+    padding: 10px;
+}
+
+/* Navigatiemenu */
+nav {
+    display: flex;
+    gap: 15px;
+}
+
+nav a {
+    text-decoration: none;
+    background-color: white;
+    color: darkblue;
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+/* Hover-effect */
+nav a:hover {
+    background-color: orange;
+    color: white;
+}
+
+/* Body inhoud */
+main {
+    background-color: white;
+    width: 80%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+/* Footer */
+footer {
+    background-color: darkblue;
+    color: white;
+    width: 80%;
+    padding: 10px;
+    text-align: center;
+}
+
+/* Tabel styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table, th, td {
+    border: 1px solid black;
+    padding: 8px;
+}
+
+/* Formulier */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input, textarea {
+    padding: 5px;
+}
+
+/* Actieve verzendknop */
+button {
+    padding: 8px;
+    background-color: darkblue;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:active {
+    background-color: red;
+}
